@@ -4,7 +4,7 @@
 
 ## 0.1.0 — Initial version
 
-- Licensed under Apache-2.0 at the owner's direction; package metadata does not assert ownership.
+- Licensed under the Apache License, Version 2.0 (Apache-2.0).
 
 - Prepared independent C11 CMake consumption under the NEXORA repository identity.
 - Added documentation and synthetic examples; production algorithms and public C names are retained.
