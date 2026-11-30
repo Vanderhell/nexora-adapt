@@ -36,16 +36,16 @@ As a subdirectory, link target `nexora::adapt`. See [integration](docs/INTEGRATI
 
 ## Memory and performance
 
-Historical SC-002 at ESP32-S3 240 MHz: train p50/p95/p99 881/881/881 cycles, observed max 6502; classify 445/445/445, max 4915; full-capacity decay training 32391/32429/32647, max 112602. Test image 227536 B; observed stack about 2736 B in 12288 B task stack. Production-only code size and RAM NOT MEASURED. Historical retained measurements, not measurements from this packaging session. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
+Historical ESP32-S3 validation at 240 MHz: train p50/p95/p99 881/881/881 cycles, observed max 6502; classify 445/445/445, max 4915; full-capacity decay training 32391/32429/32647, max 112602. Test image 227536 B; observed stack about 2736 B in 12288 B task stack. Production-only code size and RAM NOT MEASURED. Figures are retained historical measurements; no new performance measurements are claimed here. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
 
 ## Validation and limitations
 
-Historical closure: CTest 15/15, 3,603,831 checks, zero failures; strict GCC, Clang, Xtensa GCC and MSVC, ASan/UBSan. Historical reports, not tests executed during packaging. Fresh results are recorded separately in [validation](docs/VALIDATION.md). Unknown paths return UNKNOWN; exact-path classification is not generalization. Pruning and decay add capacity-dependent work.
+Retained validation evidence: CTest 15/15, 3,603,831 checks, zero failures; strict GCC, Clang, Xtensa GCC and MSVC, ASan/UBSan. These retained results are historical; current host regression results are reported separately in [validation](docs/VALIDATION.md). Unknown paths return UNKNOWN; exact-path classification is not generalization. Pruning and decay add capacity-dependent work.
 
-Research is closed; no new scientific conclusions are claimed. See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
+See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
 
 ## License and version
 
 **SPDX-License-Identifier:** Apache-2.0
 
-Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is initial packaging, not a mature or certified release.
+Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is the initial version and is not mature or certified.

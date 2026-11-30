@@ -2,7 +2,7 @@
 
 # Changelog
 
-## 0.1.0 — initial packaging
+## 0.1.0 — Initial version
 
 - Licensed under Apache-2.0 at the owner's direction; package metadata does not assert ownership.
 
