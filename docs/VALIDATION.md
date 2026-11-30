@@ -6,7 +6,7 @@
 
 **Clang 22.1.8:** strict C11 test/examples build and link PASS for Windows GNU target x86_64-w64-windows-gnu using MSYS2 UCRT sysroot and LLD. Examples 2/2 PASS. This is not an MSVC result.
 
-**MSVC:** NOT TESTED; cl.exe unavailable. **ASan/UBSan:** NOT TESTED in this packaging session. **Hardware:** NOT RUN; no hardware accessed.
+**MSVC:** NOT TESTED; cl.exe unavailable. **ASan/UBSan:** NOT TESTED; the local MinGW compiler lacks `libasan` and `libubsan` link runtimes. **Hardware:** NOT RUN; no hardware accessed.
 
 ## Historical evidence
 
@@ -25,3 +25,4 @@ Historical records are not tests executed in this session. Hardware evidence is 
 | MSVC | NOT TESTED | Compiler unavailable |
 | Xtensa GCC | CROSS-COMPILED / historical only | Check original retained records; no new device execution |
 | Other MCUs | NOT TESTED | No universal compatibility claim |
+
