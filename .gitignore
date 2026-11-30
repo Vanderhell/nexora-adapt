@@ -41,3 +41,11 @@ firmware-backup*
 hardware/
 datasets/
 research/datasets/
+results/
+**/results/
+**/datasets/
+sdkconfig
+.sfsconfig
+*.csv
+*.tsv
+
