@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # API reference — nexora-adapt
 
 Exact declarations below are reproduced from public headers; headers are canonical. Existing C symbols are retained.

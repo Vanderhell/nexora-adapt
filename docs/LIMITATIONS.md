@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Limitations — nexora-adapt
 
 Unknown paths return UNKNOWN; exact-path classification is not generalization. Pruning and decay add capacity-dependent work.

@@ -46,4 +46,6 @@ Research is closed; no new scientific conclusions are claimed. See [research sum
 
 ## License and version
 
-MIT, copyright Vanderhell. Version 0.1.0 is initial packaging, not a mature or certified release. See `LICENSE` and `CHANGELOG.md`.
+**SPDX-License-Identifier:** Apache-2.0
+
+Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is initial packaging, not a mature or certified release.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 cmake_minimum_required(VERSION 3.16)
 project(nexora-adapt VERSION 0.1.0 LANGUAGES C)
 
@@ -20,7 +21,7 @@ add_library(nexora_adapt
 add_library(nexora::adapt ALIAS nexora_adapt)
 add_library(adaptive_automata ALIAS nexora_adapt)
 add_library(aa_compact_sequence ALIAS nexora_adapt)
-set_target_properties(nexora_adapt PROPERTIES EXPORT_NAME adapt)
+set_target_properties(nexora_adapt PROPERTIES EXPORT_NAME adapt INTERFACE_NEXORA_LICENSE "Apache-2.0")
 target_include_directories(nexora_adapt
   PUBLIC
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>

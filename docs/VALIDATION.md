@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Validation — nexora-adapt
 
 ## Fresh packaging-session results (2026-11-30)

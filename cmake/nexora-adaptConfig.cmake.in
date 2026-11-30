@@ -1,2 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 @PACKAGE_INIT@
 include("${CMAKE_CURRENT_LIST_DIR}/nexora-adaptTargets.cmake")
+set(NEXORA_LICENSE "Apache-2.0")

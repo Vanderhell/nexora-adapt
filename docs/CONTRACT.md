@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Predictability contract — nexora-adapt
 
 Public headers in `include/` are normative for signatures, constants, and parameter ranges.
