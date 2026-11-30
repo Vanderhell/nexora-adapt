@@ -6,6 +6,12 @@ Public headers in `include/` are normative for signatures, constants, and parame
 
 Initialize using the public API and provide buffers with the sizes and alignment it requires. Nullability, lengths, identifiers, integer ranges, and configuration must follow header validation rules. Check every return status. Output and state mutation on failure are unspecified unless function documentation or retained tests establish otherwise.
 
+## Implemented configuration bounds
+
+- `max_states` ≥ 2; `max_sequence_length` 1–32; `evidence_increment` > 0. If decay is enabled (`decay_interval` > 0), `decay_amount` must be > 0. The sizing API returns arena size and alignment; checked arithmetic can return overflow.
+
+The public header remains authoritative for return values and any additional input validity constraints.
+
 ## Memory and capacity
 
 The caller owns context, work, input, and output memory. Use sizing APIs and alignment rules where provided; do not infer smaller requirements. Production code has no intended internal heap fallback. Total application RAM also includes caller buffers, stack, and application state. Missing measurements are NOT MEASURED.
