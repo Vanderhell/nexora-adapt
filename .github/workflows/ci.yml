@@ -1,0 +1,34 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    strategy:
+      fail-fast: false
+      matrix:
+        compiler: [gcc, clang]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure tests and examples
+        run: cmake -S . -B build -DCMAKE_C_COMPILER=${{ matrix.compiler }} -DNEXORA_BUILD_TESTS=ON -DNEXORA_BUILD_EXAMPLES=ON -DCMAKE_C_FLAGS='-Werror -Wall -Wextra -Wpedantic'
+      - name: Build and test
+        run: cmake --build build --parallel && ctest --test-dir build --output-on-failure
+      - name: Sanitizers
+        if: matrix.compiler == 'gcc'
+        run: cmake -S . -B build-san -DNEXORA_BUILD_TESTS=ON -DNEXORA_BUILD_EXAMPLES=ON -DCMAKE_C_FLAGS='-fsanitize=address,undefined -fno-omit-frame-pointer -g' -DCMAKE_EXE_LINKER_FLAGS='-fsanitize=address,undefined' && cmake --build build-san --parallel && ctest --test-dir build-san --output-on-failure
+      - name: Production-only build
+        run: cmake -S . -B build-production -DNEXORA_BUILD_TESTS=OFF -DNEXORA_BUILD_EXAMPLES=OFF && cmake --build build-production --parallel
+      - name: Install and consume package
+        run: cmake --install build-production --prefix "$RUNNER_TEMP/nexora-install" && mkdir -p "$RUNNER_TEMP/consumer" && printf 'cmake_minimum_required(VERSION 3.16)\nproject(consumer C)\nfind_package(nexora-adapt CONFIG REQUIRED)\nadd_executable(consumer main.c)\ntarget_link_libraries(consumer PRIVATE nexora::adapt)\n' > "$RUNNER_TEMP/consumer/CMakeLists.txt" && printf 'int main(void){return 0;}\n' > "$RUNNER_TEMP/consumer/main.c" && cmake -S "$RUNNER_TEMP/consumer" -B "$RUNNER_TEMP/consumer-build" -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/nexora-install" && cmake --build "$RUNNER_TEMP/consumer-build" --parallel
+  windows-msvc:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -A x64 -DNEXORA_BUILD_TESTS=ON -DNEXORA_BUILD_EXAMPLES=ON
+      - run: cmake --build build --config Release --parallel
+      - run: ctest --test-dir build -C Release --output-on-failure
