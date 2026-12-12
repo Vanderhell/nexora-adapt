@@ -46,6 +46,6 @@ See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS
 
 ## License and version
 
-**SPDX-License-Identifier:** Apache-2.0
+**NEXORA Evaluation License 1.0**
 
-Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is the initial version and is not mature or certified.
+This source is available for free internal evaluation and testing, including by businesses solely to decide whether to obtain a commercial license. Production, customer-facing, revenue-generating, and other operational use requires a separate written commercial license. Redistribution is not permitted. See [LICENSE](LICENSE) for the complete terms. Version 0.1.0 is the initial version and is not mature or certified.
