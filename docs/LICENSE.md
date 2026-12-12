@@ -1,7 +1,7 @@
-<!-- SPDX-License-Identifier: Apache-2.0 -->
-
 # License — nexora-adapt
 
-This library is distributed under the Apache License, Version 2.0. The complete, unmodified text is in [LICENSE](../LICENSE); additional attribution information is in [NOTICE](../NOTICE).
+This project is distributed under the **NEXORA Evaluation License 1.0**. The license permits free internal evaluation and testing, including by commercial organizations, solely to decide whether to obtain a commercial license.
 
-NEXORA is not affiliated with or endorsed by the Apache Software Foundation. No copyright ownership is asserted by this documentation.
+Production, customer-facing, revenue-generating, and other operational use requires a separate written commercial license. Redistribution is not permitted. See [LICENSE](../LICENSE) for the complete terms.
+
+This is a source-available license, not an open-source license.
