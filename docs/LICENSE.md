@@ -1,7 +1,7 @@
-<!-- SPDX-License-Identifier: BUSL-1.1 -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
 
 # License — nexora-adapt
 
-This project is distributed under the Business Source License 1.1 (BSL 1.1). The complete license terms, including the Change Date and Change License, are in [LICENSE](../LICENSE).
+This library is distributed under the Apache License, Version 2.0. The complete, unmodified text is in [LICENSE](../LICENSE); additional attribution information is in [NOTICE](../NOTICE).
 
-BSL 1.1 is source available, not an Open Source license. Until the Change Date, it permits non-production use.
+NEXORA is not affiliated with or endorsed by the Apache Software Foundation. No copyright ownership is asserted by this documentation.
